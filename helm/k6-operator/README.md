@@ -13,7 +13,7 @@ A Helm chart to install the k6-operator
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://grafana.github.io/helm-charts | k6operator(k6-operator) | 4.7.0 |
+| https://grafana.github.io/helm-charts | k6operator(k6-operator) | 4.8.0 |
 
 ## Values
 
